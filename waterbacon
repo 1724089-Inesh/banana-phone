@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Banana Phone</title>
+<style>
+body{ background:#111; color:white; font-family:Arial; text-align:center; }
+iframe{ border:none; }
+</style>
+</head>
+
+<body>
+
+<h1>Banana Phone</h1>
+
+<h2>Example</h2>
+<iframe src="https://example.com" width="800" height="600"></iframe>
+
+</body>
+</html>
